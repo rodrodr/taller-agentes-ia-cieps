@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resultados: ¿chat o agente?</title><meta name="robots" content="noindex"><link rel="icon" href="data:,">
+<link rel="stylesheet" href="estilo.css"></head>
+<body><main class="sala">
+<header><h1 id="titulo"></h1><div class="mandos"><button type="button" class="principal" id="ver" aria-expanded="false" aria-controls="detalle">Mostrar resultados</button></div></header>
+<p class="aviso" id="aviso" role="status" hidden></p>
+<section class="espera" id="espera" aria-live="polite"><strong id="n">–</strong><span id="n-texto">personas han respondido</span></section>
+<section id="detalle" hidden><p class="suave" id="resumen"></p><ol class="barras" id="barras"></ol></section>
+</main>
+<script src="config.js"></script><script src="preguntas.js"></script><script src="comun.js"></script><script src="resultados.js"></script></body></html>
