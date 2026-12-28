@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>El informe</title><meta name="description" content="Ejercicio del taller Trabajar con agentes de IA"><link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../curso.css"><link rel="stylesheet" href="../siete-pasos/pasos.css">
+<style>.encargo{white-space:pre-line;font-weight:500;line-height:1.45}.copiar{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:1rem;font-size:1.2rem}.copiar .boton{border:0;font-family:inherit;font-size:1.2rem;cursor:pointer}.cuenta{width:min(100%,38rem)}.cuenta li{gap:1rem}.cuenta span{text-align:right}.tabla{overflow-x:auto;margin-top:1rem}table{border-collapse:collapse;width:100%;background:var(--papel);border-radius:.6rem;font-size:1.15rem;font-variant-numeric:tabular-nums}th,td{padding:.7rem .9rem;text-align:right;border-bottom:1px solid var(--linea)}th:first-child,td:first-child{text-align:left}tr:last-child>*{border-bottom:0;font-weight:700}@media(max-width:36rem){table{font-size:1rem}th,td{padding:.6rem .4rem}}@media(max-width:600px){.cuenta li{flex-direction:column;gap:.2rem}.cuenta span{text-align:left}}.antes .cuenta li{padding:.3rem 0}.pasos .orden+.orden,.cuenta+.orden{margin-top:.9rem}</style></head>
+<body><main class="ancho">
+<header><h1>El informe</h1><p class="orden">Vas a reunir el trabajo de hoy en un informe de dos páginas. Después, otra persona comprueba tres datos.</p></header>
+<section class="antes"><h2>Antes de empezar</h2>
+<ul class="cuenta"><li><b>analisis_presupuesto</b><span>Está en la carpeta Presupuesto</span></li><li><b>debate_caja</b><span>Está en la carpeta ParlaIbero</span></li><li><b>ficha_reforma_caja</b><span>Está en la carpeta ParlaIbero</span></li></ul>
+<p class="orden">¿Te falta alguno? Descarga <a href="../../materiales/Informe.zip" download>Informe.zip</a>. Dentro hay una copia de los tres.</p></section>
+<ol class="pasos">
+<li id="paso-1"><h2><span class="num">1</span> La carpeta</h2><p class="orden">Crea una carpeta nueva con el nombre <b>Informe</b>. Copia en ella los tres archivos.</p>
+<p class="orden">Crea un proyecto con la carpeta <b>Informe</b> y abre una conversación nueva.</p><p class="orden"><a href="../crear-proyecto/index.html">Ver cómo se crea un proyecto</a></p></li>
+<li id="paso-2"><h2><span class="num">2</span> El encargo</h2><p class="orden">Lee el encargo. Cópialo, pégalo en la conversación y envíalo.</p>
+<p class="pregunta encargo" id="encargo">Escribe un informe breve sobre la Caja de Seguro Social con los tres archivos de esta carpeta: analisis_presupuesto, debate_caja y ficha_reforma_caja. Es para una persona que no conoce el tema.
+
+El informe tiene cinco partes:
+1. Resumen, en tres frases.
+2. El presupuesto de 2026 hasta abril, con una tabla de los cuatro grupos y el total.
+3. El debate de 2025, con un gráfico de barras por mes.
+4. Los argumentos a favor y en contra de la reforma, con las seis citas exactas, el nombre de la persona y la fecha.
+5. Lo que estos datos no explican.
+
+Usa solo los tres archivos. Junto a cada cifra y cada cita, escribe entre paréntesis de qué archivo sale. Di lo que muestran los datos, sin explicar las causas y sin dar tu opinión.
+
+Escribe las cifras como en Panamá: coma para los miles y punto para los decimales.
+
+Guárdalo en esta carpeta como documento de Word, con el nombre informe_caja. Ocupa dos páginas como máximo. Haz una versión sencilla. Cuando esté listo, guárdalo y termina. No lo abras: lo abro yo.</p>
+<p class="copiar"><button class="boton" type="button" data-copia="encargo">Copiar el encargo</button> <span role="status"></span></p></li>
+<li id="paso-3"><h2><span class="num">3</span> La lectura</h2><p class="orden">Abre la carpeta Informe y abre el documento <b>informe_caja</b>. Léelo entero.</p>
+<p class="orden comprueba">Busca una frase que explique una causa. Por ejemplo: «El presupuesto cambió por la reforma».</p>
+<p class="orden">Ningún archivo explica las causas. Si encuentras una frase así, pide al agente que la quite.</p>
+<p class="orden comprueba">Mira las cifras. En Panamá, los miles llevan coma: 5,429,000,000. Si llevan puntos, pide al agente que las cambie.</p>
+<p class="orden">Elige otra cosa que quieras mejorar y pídesela al agente.</p></li>
+<li id="paso-4"><h2><span class="num">4</span> La comprobación</h2><p class="orden">Cambia de asiento con otra persona. Ahora compruebas su informe en su computadora.</p>
+<ul class="cuenta"><li><b>Un porcentaje</b><span>Búscalo en analisis_presupuesto y mira la fórmula</span></li><li><b>Un número de intervenciones</b><span>Búscalo en la tabla de debate_caja</span></li><li><b>Una cita</b><span>Búscala en la intervención completa</span></li></ul>
+<p class="orden">Para la cita, abre el proyecto <b>ParlaIbero</b> y una conversación nueva. Escribe este encargo, pega la cita al final y envíalo.</p>
+<p class="pregunta">Busca esta cita en la sesión de la Asamblea Nacional de Panamá del 12 de marzo de 2025. Enséñame la intervención completa y dime quién habla:</p>
+<p class="orden comprueba">Anota el resultado de cada dato: «correcto» o «hay que corregir».</p></li>
+<li id="paso-5"><h2><span class="num">5</span> La corrección</h2><p class="orden">Vuelve a tu asiento. Lee las notas de la otra persona y corrige tu informe.</p>
+<p class="orden comprueba">Comenta con el grupo: ¿qué errores encontraron?</p></li>
+</ol>
+<p class="orden fin">El agente escribe el informe. Las personas comprueban los datos.</p><p><a href="../../index.html">Volver a la página del curso</a></p>
+</main>
+<script>
+document.querySelectorAll("[data-copia]").forEach(b => b.addEventListener("click", async () => {
+  const e = document.getElementById(b.dataset.copia), s = b.nextElementSibling;
+  try { await navigator.clipboard.writeText(e.textContent); s.textContent = "Copiado"; }
+  catch { getSelection().selectAllChildren(e); s.textContent = "El texto está seleccionado. Cópialo con el teclado."; }
+}));
+</script></body></html>
