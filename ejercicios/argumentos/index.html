@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Los argumentos</title><meta name="description" content="Ejercicio del taller Trabajar con agentes de IA"><link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../curso.css"><link rel="stylesheet" href="../siete-pasos/pasos.css">
+<style>.encargo{white-space:pre-line;font-weight:500;line-height:1.45}.copiar{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:1rem;font-size:1.2rem}.copiar .boton{border:0;font-family:inherit;font-size:1.2rem;cursor:pointer}.cuenta{width:min(100%,38rem)}.cuenta li{gap:1rem}.cuenta span{text-align:right}.tabla{overflow-x:auto;margin-top:1rem}table{border-collapse:collapse;width:100%;background:var(--papel);border-radius:.6rem;font-size:1.15rem;font-variant-numeric:tabular-nums}th,td{padding:.7rem .9rem;text-align:right;border-bottom:1px solid var(--linea)}th:first-child,td:first-child{text-align:left}tr:last-child>*{border-bottom:0;font-weight:700}@media(max-width:36rem){table{font-size:1rem}th,td{padding:.6rem .4rem}}</style></head>
+<body><main class="ancho">
+<header><h1>Los argumentos</h1><p class="orden">Vas a preparar una ficha sobre la reforma de la Caja de Seguro Social, con los argumentos a favor y en contra.</p></header>
+<section class="antes"><h2>Antes de empezar</h2><p class="orden">Usa el proyecto <b>ParlaIbero</b> del martes y abre una conversación nueva.</p><p class="orden">¿No tienes el proyecto? <a href="../parlaibero/index.html">Prepáralo aquí</a>.</p></section>
+<ol class="pasos">
+<li id="paso-1"><h2><span class="num">1</span> El debate</h2><p class="orden">El <b>Proyecto de Ley 163</b> reforma la Caja de Seguro Social. El 12 de marzo de 2025, varios diputados explicaron en la Asamblea Nacional por qué lo apoyaban o lo rechazaban.</p></li>
+<li id="paso-2"><h2><span class="num">2</span> El encargo</h2><p class="orden">Lee el encargo. Cópialo, pégalo en la conversación y envíalo.</p>
+<p class="pregunta encargo" id="encargo">Usa ParlaIbero. Lee la sesión de la Asamblea Nacional de Panamá del 12 de marzo de 2025. Ese día se debatió el Proyecto de Ley 163, que reforma la Caja de Seguro Social.
+
+Escribe una ficha con tres argumentos a favor del proyecto y tres en contra. Cada argumento lleva una cita exacta, el nombre de la persona y la fecha. Recoge lo que dice cada persona, sin dar tu opinión.
+
+Guárdala en esta carpeta como documento de Word, con el nombre ficha_reforma_caja. Haz una versión sencilla. Cuando esté lista, guárdala y termina. No la abras: la abro yo.</p>
+<p class="copiar"><button class="boton" type="button" data-copia="encargo">Copiar el encargo</button> <span role="status"></span></p></li>
+<li id="paso-3"><h2><span class="num">3</span> Las citas</h2><p class="orden">Abre la carpeta ParlaIbero y abre la ficha. Después escribe este encargo y envíalo.</p><p class="pregunta">Enséñame aquí la intervención completa de la primera cita a favor y de la primera cita en contra.</p>
+<p class="orden comprueba">Busca cada cita dentro de su intervención. Comprueba las palabras, el nombre y la fecha.</p></li>
+<li id="paso-4"><h2><span class="num">4</span> La edad de jubilación</h2><p class="orden">Escribe esta pregunta y envíala.</p><p class="pregunta">En esa sesión, ¿qué dicen Benicio Robinson y Ernesto Cedeño sobre la edad de jubilación? Dame una cita exacta de cada uno.</p>
+<p class="orden comprueba">Compara las dos posturas.</p>
+<ul class="cuenta"><li><b>Benicio Robinson</b><span>El proyecto aumenta la edad</span></li><li><b>Ernesto Cedeño</b><span>El aumento tendría que discutirse en la Asamblea</span></li></ul>
+<p class="orden comprueba">El agente recoge lo que dice cada uno. Para saber quién tiene razón, hay que leer la ley.</p></li>
+</ol>
+<p class="orden fin">Cada argumento tiene su cita. Tú compruebas que la cita es exacta.</p><p><a href="../../index.html">Volver a la página del curso</a></p>
+</main>
+<script>
+document.querySelectorAll("[data-copia]").forEach(b => b.addEventListener("click", async () => {
+  const e = document.getElementById(b.dataset.copia), s = b.nextElementSibling;
+  try { await navigator.clipboard.writeText(e.textContent); s.textContent = "Copiado"; }
+  catch { getSelection().selectAllChildren(e); s.textContent = "El texto está seleccionado. Cópialo con el teclado."; }
+}));
+</script></body></html>

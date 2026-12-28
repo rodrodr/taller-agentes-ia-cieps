@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>El debate en cifras</title><meta name="description" content="Ejercicio del taller Trabajar con agentes de IA"><link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../curso.css"><link rel="stylesheet" href="../siete-pasos/pasos.css">
+<style>.encargo{white-space:pre-line;font-weight:500;line-height:1.45}.copiar{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:1rem;font-size:1.2rem}.copiar .boton{border:0;font-family:inherit;font-size:1.2rem;cursor:pointer}.cuenta{width:min(100%,38rem)}.cuenta li{gap:1rem}.cuenta span{text-align:right}.tabla{overflow-x:auto;margin-top:1rem}table{border-collapse:collapse;width:100%;background:var(--papel);border-radius:.6rem;font-size:1.15rem;font-variant-numeric:tabular-nums}th,td{padding:.7rem .9rem;text-align:right;border-bottom:1px solid var(--linea)}th:first-child,td:first-child{text-align:left}tr:last-child>*{border-bottom:0;font-weight:700}@media(max-width:36rem){table{font-size:1rem}th,td{padding:.6rem .4rem}}</style></head>
+<body><main class="ancho">
+<header><h1>El debate en cifras</h1><p class="orden">Vas a contar cuándo se habló de la Caja de Seguro Social en la Asamblea Nacional. El agente busca en ParlaIbero y prepara un gráfico.</p></header>
+<section class="antes"><h2>Antes de empezar</h2><p class="orden">Usa el proyecto <b>ParlaIbero</b> del martes y abre una conversación nueva.</p><p class="orden">¿No tienes el proyecto? <a href="../parlaibero/index.html">Prepáralo aquí</a>.</p></section>
+<ol class="pasos">
+<li id="paso-1"><h2><span class="num">1</span> Las tres preguntas</h2><p class="orden">Copia el encargo, pégalo en la conversación y envíalo.</p>
+<p class="pregunta encargo" id="encargo">Usa ParlaIbero para responder a tres preguntas sobre la Asamblea Nacional de Panamá en 2025. Cuenta las intervenciones que mencionan «Caja de Seguro Social».
+
+1. ¿Cuántas hubo cada mes? ¿En qué mes hubo más?
+2. ¿En qué sesión de ese mes se concentraron? Dime la fecha y cuántas hubo.
+3. ¿Quién pronunció más palabras en esa sesión? Si un nombre aparece escrito de varias formas, súmalas.
+
+Escribe las cifras como en Panamá: coma para los miles y punto para los decimales.</p>
+<p class="copiar"><button class="boton" type="button" data-copia="encargo">Copiar el encargo</button> <span role="status"></span></p>
+<p class="orden comprueba">Comprueba las respuestas.</p>
+<ul class="cuenta"><li><b>Mes</b><span>Febrero, 1,087 intervenciones</span></li><li><b>Sesión</b><span>13 de febrero, 1,047 intervenciones</span></li><li><b>Persona</b><span>Dino Mon, director de la Caja, unas 78,000 palabras</span></li></ul></li>
+<li id="paso-2"><h2><span class="num">2</span> El gráfico</h2><p class="orden">En la misma conversación, copia y envía este encargo.</p>
+<p class="pregunta encargo" id="encargo-2">Crea un Excel con las intervenciones de cada mes y un gráfico de barras. Indica que los datos llegan hasta octubre de 2025. Guárdalo en esta carpeta con el nombre debate_caja.
+
+Haz una versión sencilla. Cuando tenga la tabla y el gráfico, guarda el Excel y termina. No lo abras: lo abro yo.</p>
+<p class="copiar"><button class="boton" type="button" data-copia="encargo-2">Copiar el encargo</button> <span role="status"></span></p>
+<p class="orden comprueba">Abre la carpeta ParlaIbero y abre el Excel <b>debate_caja</b>. La barra más alta es la de febrero.</p></li>
+<li id="paso-3"><h2><span class="num">3</span> La explicación</h2><p class="orden">¿Por qué febrero? La sesión que empezó el 13 de febrero duró 13 días. La Asamblea debatió la reforma de la Caja de Seguro Social.</p>
+<p class="orden comprueba">Comenta con el grupo: ¿qué te dice el gráfico y qué no te dice?</p></li>
+</ol>
+<p class="orden fin">Las cifras dicen cuándo se habló y quién habló. Para saber qué se dijo, hay que leer.</p><p><a href="../../index.html">Volver a la página del curso</a></p>
+</main>
+<script>
+document.querySelectorAll("[data-copia]").forEach(b => b.addEventListener("click", async () => {
+  const e = document.getElementById(b.dataset.copia), s = b.nextElementSibling;
+  try { await navigator.clipboard.writeText(e.textContent); s.textContent = "Copiado"; }
+  catch { getSelection().selectAllChildren(e); s.textContent = "El texto está seleccionado. Cópialo con el teclado."; }
+}));
+</script></body></html>
