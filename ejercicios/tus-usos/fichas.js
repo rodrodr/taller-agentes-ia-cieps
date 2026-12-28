@@ -27,6 +27,6 @@ function nombreSkill(t) {
 const Guardado = {
   leer(c, d) { try { return JSON.parse(localStorage.getItem('taller-' + c)) || d; } catch { return d; } },
   poner(c, v) { try { localStorage.setItem('taller-' + c, JSON.stringify(v)); } catch {} },
-  borrar() { try { ['usos', 'elegida', 'ficha', 'nombre', 'validacion'].forEach(c => localStorage.removeItem('taller-' + c)); } catch {} }
+  borrar() { try { ['usos', 'elegida', 'ficha', 'nombre', 'validacion', 'plan'].forEach(c => localStorage.removeItem('taller-' + c)); } catch {} }
 };
 if (typeof module !== 'undefined') module.exports = { RESERVA, textoFicha, nombreSkill };
