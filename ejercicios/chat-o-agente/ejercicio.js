@@ -62,7 +62,8 @@
       li.append(T.nodo("p", "texto", p.texto), d); lista.append(li);
     });
     const estado = T.nodo("div", "estado"); estado.setAttribute("role", "status");
-    pintar(foco && h, h, estado, lista,
+    const curso = T.nodo("a", "", "Volver a la página del curso"); curso.href = "../../index.html";
+    pintar(foco && h, h, estado, curso, lista,
       boton("secundario", "Responde otra persona", () => { s = nuevo(); guardar(); inicio(true); }));
     s.enviado ? estado.append(T.nodo("span", "", "Respuestas ya enviadas.")) : enviar(estado);
   }

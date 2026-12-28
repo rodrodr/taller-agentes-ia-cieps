@@ -1,0 +1,44 @@
+:root{
+  color-scheme:light dark;
+  --fondo:light-dark(#f1f5f7,#0e1a24);--papel:light-dark(#fff,#162734);--tinta:light-dark(#142635,#edf3f6);
+  --suave:light-dark(#4b5f6e,#adc0cc);--linea:light-dark(#c4d1d9,#385062);--marca:light-dark(#123a5a,#a9d3ec);
+  --banda:#123a5a;--agente:light-dark(#0b5f73,#83d6e8);--agente-f:light-dark(#def3f7,#123641);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:1.125rem/1.5 "Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif}
+h1,h2,h3,p,ol{margin:0}h1,h2,h3{line-height:1.1;letter-spacing:-.015em;text-wrap:balance}
+.ancho{width:min(100% - 2.5rem,58rem);margin-inline:auto}
+:focus-visible{outline:3px solid var(--marca);outline-offset:3px}
+.portada{background:var(--banda);color:#fff;padding-block:clamp(2.5rem,8vh,4.5rem)}
+.portada h1{font-size:clamp(2.4rem,9vw,4.5rem);max-width:13ch}
+.lema{margin-top:1rem;font-size:clamp(1.2rem,4vw,1.5rem);line-height:1.35;max-width:32ch}
+.lugar{margin-top:1.25rem;color:#c9dfec}
+.bajar{margin-top:1.5rem}.bajar a{display:inline-block;padding:.7rem 1.3rem;border:2px solid #fff;border-radius:.6rem;color:#fff;font-weight:600;text-decoration:none}.bajar a:hover{background:#fff;color:var(--banda)}.portada :focus-visible{outline-color:#fff}
+.dias{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(1rem,3vh,1.75rem);border-bottom:2px solid var(--linea)}
+.dias a{padding:.6rem .25rem .7rem;margin-bottom:-2px;border-bottom:5px solid transparent;color:var(--suave);text-align:center;text-decoration:none;line-height:1.2}
+.dias b{display:block;font-size:2rem;line-height:1.1;font-variant-numeric:tabular-nums}
+.dias a:hover{color:var(--marca)}
+.dias [aria-selected=true]{color:var(--marca);border-color:var(--agente);font-weight:600}
+.panel{padding-block:1.75rem 3rem}.panel[hidden]{display:none}
+.cuerpo{display:grid;gap:.4rem;justify-items:start}
+h2{font-size:1.75rem;color:var(--marca)}
+.marca{display:inline-block;vertical-align:.25em;padding:.2rem .6rem;border-radius:1rem;background:var(--marca);color:var(--papel);font-size:.9rem;letter-spacing:0}
+.bloques{list-style:none;padding:0;width:100%;margin-top:.9rem}
+.bloque{border-top:1px solid var(--linea)}
+summary,.pausa{display:flex;align-items:center;gap:1rem}
+summary{padding-block:1.05rem;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+summary h3{flex:1;font-size:1.4rem}summary:hover h3{color:var(--agente)}
+summary::after{content:"";flex:none;width:.6rem;height:.6rem;margin:-.3rem .3rem 0 0;border:solid var(--agente);border-width:0 3px 3px 0;transform:rotate(45deg);transition:transform .15s}
+[open]>summary::after{margin-top:.3rem;transform:rotate(-135deg)}
+.dentro{display:grid;gap:.35rem;justify-items:start;padding-bottom:1.6rem}
+summary span,.pausa span{flex:none;font-size:1.05rem;color:var(--suave);font-variant-numeric:tabular-nums}
+.pausa{justify-content:space-between}.pausa span{margin-right:2.2rem}
+.pausa{padding-block:.7rem;border-top:1px solid var(--linea);color:var(--suave)}
+.ejercicio{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;width:min(100%,26rem);margin-top:.85rem;padding:.9rem 1.2rem;border:2px solid;border-radius:.8rem;background:var(--agente-f);color:var(--agente);text-decoration:none}
+.ejercicio small{display:block;font-size:1rem}.ejercicio b{font-size:1.35rem;line-height:1.2}
+.ejercicio svg{flex:none;width:1.8rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .15s}
+.ejercicio:hover svg{transform:translateX(4px)}
+.video{width:100%;margin:.85rem 0 0}.video video{display:block;width:100%;height:auto;border-radius:.8rem;border:1px solid var(--linea);background:#f1f5f7}
+.video figcaption{margin-top:.6rem;line-height:1.3}.video small{display:block;font-size:1rem;color:var(--suave)}.video b{font-size:1.25rem}
+@media(max-width:36rem){.dias a{font-size:1rem}.dias b{font-size:1.6rem}summary{gap:.75rem}summary h3{font-size:1.25rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}

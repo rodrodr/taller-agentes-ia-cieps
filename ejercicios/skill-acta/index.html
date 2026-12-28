@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La skill del acta</title><meta name="description" content="Ejercicio del taller Trabajar con agentes de IA"><link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../curso.css"><link rel="stylesheet" href="../siete-pasos/pasos.css"><link rel="stylesheet" href="acta.css"></head>
+<body><main class="ancho">
+<header><h1>La skill del acta</h1><p class="orden">Vas a enseñar al agente a hacer las actas a tu manera. Tú decides el contenido y el formato.</p></header>
+<section class="antes"><h2>Antes de empezar</h2><p class="orden">Descarga la carpeta Actas. Contiene los apuntes de tres reuniones.</p><a class="boton" href="../../materiales/Actas.zip" download>Descargar Actas.zip</a><p><b>En Windows:</b> haz clic derecho en el archivo y elige «Extraer todo». <b>En Mac:</b> haz doble clic en el archivo.</p></section>
+<ol class="pasos">
+<li id="paso-1"><h2><span class="num">1</span> El proyecto</h2><p class="orden">Crea un proyecto con la carpeta <b>Actas</b> y abre una conversación nueva.</p><p><a href="../crear-proyecto/index.html">Ver cómo se crea un proyecto</a></p></li>
+<li id="paso-2"><h2><span class="num">2</span> Un acta sin skill</h2><p class="orden">Escribe este encargo y envíalo.</p><p class="pregunta">Haz el acta de la reunión de enero en Word. Guárdala con este nombre: «acta enero sin skill.docx».</p><p class="orden comprueba">Abre el acta. Compárala con la de otra persona: son distintas.</p></li>
+<li id="paso-3"><h2><span class="num">3</span> Tus decisiones</h2><p class="orden">Elige cómo quieres tus actas. La muestra cambia con cada decisión.</p>
+<div class="diseno">
+<form id="decisiones">
+<fieldset class="campo"><legend><label for="institucion">¿Cómo se llama tu institución?</label></legend><input type="text" id="institucion" maxlength="70" autocomplete="off"></fieldset>
+<fieldset class="campo"><legend>¿Qué partes tiene el acta?</legend>
+<label><input type="checkbox" name="partes" value="asistentes" checked> Asistentes</label><label><input type="checkbox" name="partes" value="temas" checked> Temas tratados</label><label><input type="checkbox" name="partes" value="acuerdos" checked> Acuerdos</label><label><input type="checkbox" name="partes" value="tareas" checked> Tareas</label><label><input type="checkbox" name="partes" value="proxima" checked> Próxima reunión</label></fieldset>
+<fieldset class="campo"><legend>¿Qué quieres destacar?</legend>
+<label><input type="radio" name="destacar" value="acuerdos" checked> Los acuerdos</label><label><input type="radio" name="destacar" value="responsables"> Los responsables</label><label><input type="radio" name="destacar" value="fechas"> Las fechas</label></fieldset>
+<fieldset class="campo"><legend>¿Cómo se ven las tareas?</legend>
+<label><input type="radio" name="tareas" value="tabla" checked> En una tabla</label><label><input type="radio" name="tareas" value="lista"> En una lista</label></fieldset>
+<fieldset class="campo"><legend>¿Qué letra usa?</legend>
+<label style="font-family:Arial"><input type="radio" name="letra" value="Arial" checked> Arial</label><label style="font-family:Georgia"><input type="radio" name="letra" value="Georgia"> Georgia</label><label style="font-family:Verdana"><input type="radio" name="letra" value="Verdana"> Verdana</label></fieldset>
+<fieldset class="campo colores"><legend>¿Qué color tiene?</legend>
+<label><input type="radio" name="color" value="#123A5A" checked><i style="background:#123A5A"></i> Azul</label><label><input type="radio" name="color" value="#1E6B45"><i style="background:#1E6B45"></i> Verde</label><label><input type="radio" name="color" value="#8A1C2B"><i style="background:#8A1C2B"></i> Granate</label><label><input type="radio" name="color" value="#B84E08"><i style="background:#B84E08"></i> Naranja</label><label><input type="radio" name="color" value="#444444"><i style="background:#444444"></i> Gris</label></fieldset>
+</form>
+<figure class="muestra"><figcaption>Así será tu acta</figcaption><div id="hoja" aria-live="off"></div></figure>
+</div></li>
+<li id="paso-4"><h2><span class="num">4</span> Tu skill</h2><p class="orden">Este es tu encargo. Cópialo, pégalo en la misma conversación y envíalo.</p>
+<p class="pregunta encargo" id="encargo"></p><p class="copiar"><button class="boton" type="button" id="copiar">Copiar el encargo</button> <span id="copiado" role="status"></span></p>
+<p class="aviso"><b>El programa puede pedir permiso para guardar la skill.</b> Contesta: <b>Sí</b></p></li>
+<li id="paso-5"><h2><span class="num">5</span> Un acta con tu skill</h2><p class="orden">Abre una conversación nueva en el mismo proyecto. Escribe este encargo y envíalo.</p><p class="pregunta">Usa la skill acta. Haz el acta de la reunión de enero.</p><p class="orden comprueba">Abre el acta. Comprueba que tiene tus partes, tu letra y tu color.</p></li>
+<li id="paso-6"><h2><span class="num">6</span> Otra reunión</h2><p class="orden">Escribe este encargo y envíalo.</p><p class="pregunta">Usa la skill acta. Haz el acta de la reunión de febrero.</p><p class="orden comprueba">Abre las dos actas. Tienen el mismo formato.</p></li>
+<li id="paso-7"><h2><span class="num">7</span> Word, PDF y Excel</h2><p class="orden">Escribe este encargo y envíalo.</p><p class="pregunta">Usa la skill acta. Haz el acta de la reunión de marzo en Word y en PDF. Pon las tareas de las tres reuniones en un Excel, con cuatro columnas: reunión, tarea, responsable y fecha.</p><p class="orden comprueba">Abre los tres archivos. En los apuntes hay tres tareas sin fecha. Búscalas en el Excel: tienen que decir «No consta».</p></li>
+</ol>
+<p class="orden fin">Una skill enseña al agente a hacer un trabajo.</p><p><a href="../../index.html">Volver a la página del curso</a></p>
+</main><script src="acta.js"></script></body></html>

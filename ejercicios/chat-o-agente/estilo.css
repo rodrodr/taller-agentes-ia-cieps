@@ -36,6 +36,7 @@ button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
 .bien{color:var(--bien);font-weight:700}.mal{color:var(--mal);font-weight:700}
 .estado{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;min-height:2.75rem}
 .consejo{padding:.8rem 1.1rem;border-radius:.6rem;background:var(--papel);color:var(--marca);font-size:1.2rem;font-weight:700}
+.pila>a{color:var(--marca);font-weight:600;padding-block:.4rem}
 /* Vista del docente */
 .sala{width:min(100% - 3rem,76rem);padding-block:clamp(1rem,2.5vh,2.5rem)}
 .sala header{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between;margin-bottom:.75rem}

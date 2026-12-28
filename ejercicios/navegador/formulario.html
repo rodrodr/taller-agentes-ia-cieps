@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Solicitud de cisternas</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../curso.css"><link rel="stylesheet" href="formulario.css"></head>
+<body><main class="ancho">
+<header><h1>Solicitud de cisternas</h1><p>Página de práctica con datos inventados. No envía nada fuera de este navegador.</p></header>
+<form id="solicitud" autocomplete="off">
+<h2 id="titulo">Solicitud nueva</h2>
+<label>Barrio<select name="barrio" required><option value="">Elige un barrio</option><option>Buena Vista</option><option>El Mirador</option><option>Las Lomas</option><option>San Isidro</option><option>Villa Nueva</option></select></label>
+<label>Persona de contacto<input name="contacto"></label>
+<label>Número de familias<input name="familias" type="number" min="1"></label>
+<label>Días sin agua<input name="dias" type="number" min="1"></label>
+<fieldset><legend>Prioridad</legend><label><input type="radio" name="prioridad" value="Alta"> Alta: 3 días o más sin agua</label><label><input type="radio" name="prioridad" value="Normal"> Normal: menos de 3 días sin agua</label></fieldset>
+<button class="principal" id="guardar">Guardar borrador</button>
+</form>
+<section aria-labelledby="lista"><h2 id="lista">Borradores</h2><p id="vacio">Todavía no hay borradores.</p>
+<div class="tabla"><table hidden><thead><tr><th>Barrio</th><th>Contacto</th><th>Familias</th><th>Días sin agua</th><th>Prioridad</th><th><span class="oculto">Acciones</span></th></tr></thead><tbody></tbody></table></div>
+<p id="estado" role="status"></p>
+<button class="principal" id="enviar" type="button" hidden>Enviar todas</button> <button class="simple" id="vaciar" type="button" hidden>Empezar de nuevo</button></section>
+</main><script src="formulario.js"></script></body></html>

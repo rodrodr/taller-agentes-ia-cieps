@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Una reunión, un solo encargo</title><meta name="description" content="Ejercicio del taller Trabajar con agentes de IA"><link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../curso.css"><link rel="stylesheet" href="../siete-pasos/pasos.css">
+<style>.encargo{white-space:pre-line;font-weight:500;line-height:1.45}.copiar{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:1rem;font-size:1.2rem}.copiar .boton{border:0;font-family:inherit;font-size:1.2rem;cursor:pointer}</style></head>
+<body><main class="ancho">
+<header><h1>Una reunión, un solo encargo</h1><p class="orden">Vas a organizar una reunión sobre el agua. Claude escribe la convocatoria, crea el evento y prepara la invitación. Tú lo revisas y envías el correo.</p></header>
+<section class="antes"><h2>Antes de empezar</h2><p class="orden">Este ejercicio se hace en Claude. Necesitas el plugin <b>Reunión</b>, la carpeta <b>Reunion</b> y la <b>cuenta de Google de prueba</b>.</p><p class="orden">¿No tienes el plugin en Claude? <a href="../plugin-reunion/index.html#paso-1">Añádelo ahora</a>.</p></section>
+<ol class="pasos">
+<li id="paso-1"><h2><span class="num">1</span> La preparación</h2><p class="orden">Crea un proyecto con la carpeta <b>Reunion</b> y abre una conversación nueva.</p><p><a href="../crear-proyecto/index.html">Ver cómo se crea un proyecto</a></p>
+<p class="orden comprueba">Haz clic en el botón <b>+</b> del cuadro de mensaje, entra en <b>Conectores</b> y activa Google Calendar y Gmail.</p></li>
+<li id="paso-2"><h2><span class="num">2</span> El encargo</h2><p class="orden">Lee el encargo. Cópialo, pégalo en la conversación y envíalo.</p>
+<p class="pregunta encargo" id="encargo">Organiza una reunión sobre la contaminación del río La Villa. Es el jueves 18 de febrero de 2027, de 10:00 a 11:00, hora de Panamá, en la sala 2. Asisten el Ministerio de Salud, el Ministerio de Ambiente y el IDAAN. El objetivo es decidir cómo se avisa a los vecinos.
+
+Haz tres cosas:
+1. Escribe la convocatoria y guárdala en Word en esta carpeta.
+2. Crea el evento en mi calendario. No añadas invitados.
+3. Prepara en Gmail un borrador con la invitación. Deja vacío el destinatario. No envíes el correo.</p>
+<p class="copiar"><button class="boton" type="button" id="copiar">Copiar el encargo</button> <span id="copiado" role="status"></span></p>
+<p class="aviso"><b>Claude puede pedir permiso antes de actuar.</b> Lee lo que va a hacer y contesta: <b>Permitir una vez</b></p>
+<p class="orden comprueba">Mientras trabaja, mira qué usa. Busca estas cuatro piezas.</p>
+<div class="dos"><figure><figcaption><b>La skill convocatoria</b> Escribe la convocatoria.</figcaption></figure><figure><figcaption><b>ParlaIbero</b> Busca las citas de la Asamblea Nacional.</figcaption></figure><figure><figcaption><b>Google Calendar</b> Crea el evento.</figcaption></figure><figure><figcaption><b>Gmail</b> Prepara el borrador.</figcaption></figure></div></li>
+<li id="paso-3"><h2><span class="num">3</span> La revisión</h2><p class="orden">Ahora trabajas tú. Abre el documento de Word, el evento y el borrador. Los tres tienen que decir lo mismo.</p>
+<ul class="cuenta"><li>El día es jueves 18 de febrero.</li><li>La hora es de 10:00 a 11:00.</li><li>El lugar es la sala 2.</li></ul></li>
+<li id="paso-4"><h2><span class="num">4</span> La cita</h2><p class="orden">La convocatoria tiene tres citas de la Asamblea Nacional. Escribe este encargo y envíalo.</p><p class="pregunta">Enséñame aquí la intervención completa de la primera cita.</p>
+<p class="orden comprueba">Busca la cita dentro de la intervención. Comprueba las palabras, el nombre y la fecha.</p></li>
+<li id="paso-5"><h2><span class="num">5</span> El envío</h2><p class="orden">Abre el borrador en Gmail. En el destinatario, escribe el correo de prueba de la persona que está a tu lado y haz clic en <b>Enviar</b>.</p>
+<p class="orden comprueba">Espera su invitación y léela.</p></li>
+</ol>
+<p class="orden fin">Un solo encargo, cuatro piezas. Tú revisas y envías.</p><p><a href="../../index.html">Volver a la página del curso</a></p>
+</main>
+<script>
+document.getElementById("copiar").addEventListener("click", async () => {
+  const e = document.getElementById("encargo"), s = document.getElementById("copiado");
+  try { await navigator.clipboard.writeText(e.textContent); s.textContent = "Copiado"; }
+  catch { getSelection().selectAllChildren(e); s.textContent = "El texto está seleccionado. Cópialo con el teclado."; }
+});
+</script></body></html>

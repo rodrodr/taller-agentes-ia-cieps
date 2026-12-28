@@ -1,0 +1,15 @@
+.diseno{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:2rem;margin-top:1.5rem;align-items:start}
+.campo{border:0;margin:0 0 1.6rem;padding:0;min-width:0}.campo legend{padding:0;margin-bottom:.45rem;font-size:1.25rem;font-weight:600;color:var(--marca)}
+.campo>label{display:flex;align-items:center;gap:.7rem;min-height:2.75rem;font-size:1.2rem;cursor:pointer}
+.campo input[type=checkbox],.campo input[type=radio]{flex:none;width:1.35rem;height:1.35rem;margin:0;accent-color:var(--agente)}
+.campo input[type=text]{width:100%;padding:.7rem .9rem;border:2px solid var(--linea);border-radius:.6rem;background:var(--papel);color:var(--tinta);font:inherit;font-size:1.2rem}
+.colores i{width:1.7rem;height:1.7rem;border-radius:.35rem;border:1px solid var(--linea)}
+.muestra{position:sticky;top:1rem;margin:0}.muestra figcaption{margin-bottom:.6rem;font-size:1.25rem;font-weight:600;color:var(--marca)}
+#hoja{--c:#123A5A;min-height:34rem;padding:2rem 1.8rem;background:#fff;color:#222;border:1px solid var(--linea);box-shadow:0 2px 10px #0002;font-size:.86rem;line-height:1.45}
+#hoja .inst{color:var(--c);font-weight:700}#hoja h3{margin:.3rem 0 .1rem;font-size:1.35rem;letter-spacing:0;color:var(--c)}#hoja .datos{padding-bottom:.7rem;border-bottom:3px solid var(--c)}
+#hoja h4{margin:1rem 0 .25rem;font-size:1rem;color:var(--c)}#hoja ul{margin:0;padding-left:1.1rem}
+#hoja table{width:100%;border-collapse:collapse}#hoja th{background:var(--c);color:#fff;text-align:left}#hoja th,#hoja td{padding:.3rem .45rem;border:1px solid #bbb;vertical-align:top}
+#hoja mark{background:none;color:var(--c);font-weight:700}#hoja .caja{padding:.6rem .8rem;border:2px solid var(--c)}#hoja .caja h4{margin-top:0}
+.encargo{white-space:pre-line;font-weight:500;line-height:1.45}.copiar{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:1rem;font-size:1.2rem}
+button.boton{border:0;font:inherit;font-size:1.2rem;font-weight:600;cursor:pointer}
+@media(max-width:52rem){.diseno{grid-template-columns:minmax(0,1fr)}.muestra{position:static}#hoja{min-height:0;padding:1.3rem 1.1rem}}

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Del mensaje al formulario</title><meta name="description" content="Ejercicio del taller Trabajar con agentes de IA"><link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../curso.css"><link rel="stylesheet" href="../siete-pasos/pasos.css"><style>.url{overflow-wrap:anywhere}</style></head>
+<body><main class="ancho">
+<header><h1>Del mensaje al formulario</h1><p class="orden">Cinco barrios han pedido cisternas por mensaje. El agente pasa sus solicitudes a un formulario web. Tú las revisas y las envías.</p></header>
+<section class="antes"><h2>Antes de empezar</h2><p class="orden">Descarga la carpeta Solicitudes.</p><a class="boton" href="../../materiales/Solicitudes.zip" download>Descargar Solicitudes.zip</a><p><b>En Windows:</b> haz clic derecho en el archivo y elige «Extraer todo». <b>En Mac:</b> haz doble clic en el archivo.</p><p class="orden">Abre la carpeta y lee los cinco mensajes del archivo <b>solicitudes.txt</b>.</p></section>
+<ol class="pasos">
+<li id="paso-1"><h2><span class="num">1</span> La conexión</h2><p class="orden">Playwright permite al agente usar un navegador. Conéctalo a tu programa.</p>
+<div class="dos"><figure><figcaption><b>OpenCode</b> La conexión ya está dentro de la carpeta. No tienes que hacer nada.</figcaption></figure><figure><figcaption><b>Claude</b> Abre la carpeta Solicitudes y haz doble clic en el archivo <b>Playwright.mcpb</b>. Claude pregunta: «¿Quieres instalar Playwright?». Haz clic en <b>Instalar</b>.</figcaption></figure></div>
+<p class="orden comprueba">Crea un proyecto con la carpeta <b>Solicitudes</b> y abre una conversación nueva.</p><p><a href="../crear-proyecto/index.html">Ver cómo se crea un proyecto</a></p></li>
+<li id="paso-2"><h2><span class="num">2</span> La primera página</h2><p class="orden">Escribe este encargo y envíalo.</p><p class="pregunta">Usa Playwright. Abre esta página y dime qué datos pide el formulario: <span class="url">formulario.html</span></p>
+<p class="aviso"><b>Claude puede pedir permiso antes de actuar.</b> Lee lo que va a hacer y contesta: <b>Permitir siempre</b></p>
+<p class="orden comprueba">Se abre una ventana nueva del navegador. El formulario pide cinco datos: barrio, contacto, familias, días sin agua y prioridad.</p></li>
+<li id="paso-3"><h2><span class="num">3</span> Las solicitudes</h2><p class="orden">Escribe este encargo y envíalo. Mira la ventana del navegador mientras el agente trabaja.</p><p class="pregunta">Rellena el formulario con las solicitudes del archivo solicitudes.txt. Guarda un borrador de cada una. Si falta un dato, deja el campo vacío y dímelo. No envíes las solicitudes. Deja abierto el navegador.</p><p class="orden comprueba">En la página hay cinco borradores. En el de Buena Vista falta el número de familias.</p></li>
+<li id="paso-4"><h2><span class="num">4</span> El dato que falta</h2><p class="orden">Has llamado a Buena Vista y ya tienes el dato. Escribe este encargo y envíalo.</p><p class="pregunta">En Buena Vista hay 70 familias. Corrige su borrador. No envíes las solicitudes. Deja abierto el navegador.</p><p class="orden comprueba">El borrador de Buena Vista dice <b>70</b>.</p></li>
+<li id="paso-5"><h2><span class="num">5</span> El envío</h2><p class="orden">Ahora trabajas tú. Compara cada borrador con su mensaje.</p>
+<ul class="cuenta"><li>Hay cinco barrios, uno por mensaje.</li><li>El contacto, las familias y los días son los del mensaje.</li><li>Las Lomas, San Isidro y Villa Nueva tienen prioridad alta.</li></ul>
+<p class="orden comprueba">En la ventana del navegador, haz clic en <b>Enviar todas</b>. La página dice: «Has enviado 5 solicitudes».</p></li>
+</ol>
+<p class="orden fin">El agente rellena el formulario. Tú lo revisas y lo envías.</p><p><a href="../../index.html">Volver a la página del curso</a></p>
+</main><script>document.querySelector(".url").textContent = new URL("formulario.html", location.href).href;</script></body></html>
