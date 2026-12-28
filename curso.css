@@ -13,6 +13,7 @@ h1,h2,h3,p,ol{margin:0}h1,h2,h3{line-height:1.1;letter-spacing:-.015em;text-wrap
 .portada h1{font-size:clamp(2.4rem,9vw,4.5rem);max-width:13ch}
 .lema{margin-top:1rem;font-size:clamp(1.2rem,4vw,1.5rem);line-height:1.35;max-width:32ch}
 .lugar{margin-top:1.25rem;color:#c9dfec}
+.profesor{margin-top:.8rem;line-height:1.45}
 .bajar{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}.bajar a{display:inline-block;padding:.7rem 1.3rem;border:2px solid #fff;border-radius:.6rem;color:#fff;font-weight:600;text-decoration:none}.bajar a:hover{background:#fff;color:var(--banda)}.portada :focus-visible{outline-color:#fff}
 .dias{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(1rem,3vh,1.75rem);border-bottom:2px solid var(--linea)}
 .dias a{padding:.6rem .25rem .7rem;margin-bottom:-2px;border-bottom:5px solid transparent;color:var(--suave);text-align:center;text-decoration:none;line-height:1.2}
