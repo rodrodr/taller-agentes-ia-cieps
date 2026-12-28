@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La ruta</title><meta name="description" content="Ejercicio del taller Trabajar con agentes de IA"><link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../curso.css"><link rel="stylesheet" href="../siete-pasos/pasos.css"><link rel="stylesheet" href="../tus-usos/usos.css"></head>
+<body><main class="ancho">
+<header><h1>La ruta</h1><p class="orden">Vas a planificar tu skill en una ficha. Después, el agente leerá la ficha para crearla.</p></header>
+<p class="aviso"><b>No escribas nombres ni datos de personas reales.</b> Lo que escribas se guarda solo en este navegador.</p>
+<ol class="pasos">
+<li id="paso-1"><h2><span class="num">1</span> El camino</h2><p class="orden">Una skill se hace en seis pasos. Ya has hecho el primero.</p>
+<ol class="camino"><li class="hecho">Elegir</li><li aria-current="step">Planificar</li><li>Crear</li><li>Probar</li><li>Validar</li><li>Usar</li></ol>
+<p class="orden comprueba">Esta es una ficha terminada.</p><dl class="ficha" id="ejemplo"></dl></li>
+<li id="paso-2"><h2><span class="num">2</span> Tu ficha</h2><p class="orden">Esta es la tarea que has elegido.</p><p class="elegida" id="tarea"></p><p><a href="../tus-usos/index.html">Elegir otra tarea</a></p>
+<p class="orden comprueba" id="de-reserva" hidden>Esta ficha ya está completa. Cambia las reglas para tu oficina.</p>
+<form id="formulario" onsubmit="return false">
+<div class="campo"><label for="nombre">Nombre</label><small id="a-nombre">Dos o tres palabras. Ejemplo: responder-solicitudes</small><input type="text" id="nombre" maxlength="60" autocomplete="off" aria-describedby="a-nombre"></div>
+<div class="campo"><label for="recibe">¿Qué recibe?</label><small id="a-recibe">El archivo o el texto que le das.</small><textarea id="recibe" rows="2" maxlength="300" aria-describedby="a-recibe"></textarea></div>
+<div class="campo"><label for="consulta">¿Qué consulta?</label><small id="a-consulta">El archivo con la información que necesita. Si no necesita ninguno, escribe: Ningún otro archivo.</small><textarea id="consulta" rows="2" maxlength="300" aria-describedby="a-consulta"></textarea></div>
+<div class="campo"><label for="entrega">¿Qué entrega?</label><small id="a-entrega">El tipo de archivo y su tamaño.</small><textarea id="entrega" rows="2" maxlength="300" aria-describedby="a-entrega"></textarea></div>
+<div class="campo"><label for="regla1">Regla 1</label><small id="a-regla">Qué hace siempre.</small><textarea id="regla1" rows="2" maxlength="300" aria-describedby="a-regla"></textarea></div>
+<div class="campo"><label for="regla2">Regla 2</label><textarea id="regla2" rows="2" maxlength="300"></textarea></div>
+<div class="campo"><label for="regla3">Regla 3</label><small id="a-regla3">Qué hace si falta un dato.</small><textarea id="regla3" rows="2" maxlength="300" aria-describedby="a-regla3"></textarea></div>
+<div class="campo"><label for="noUsa">¿Qué datos no usa?</label><small id="a-noUsa">Los datos que el agente no debe recibir ni escribir.</small><textarea id="noUsa" rows="2" maxlength="300" aria-describedby="a-noUsa"></textarea></div>
+<div class="campo"><label for="compruebo">¿Cómo lo compruebas?</label><small id="a-compruebo">Qué miras para saber que está bien.</small><textarea id="compruebo" rows="2" maxlength="300" aria-describedby="a-compruebo"></textarea></div>
+</form></li>
+<li id="paso-3"><h2><span class="num">3</span> Otra persona la lee</h2><p class="orden">Enseña tu ficha a un compañero. Tu compañero te hace una pregunta sobre lo que no entiende.</p><p class="orden comprueba">Cambia tu ficha para responder a esa pregunta.</p></li>
+<li id="paso-4"><h2><span class="num">4</span> Tu carpeta</h2><p class="orden">Descarga tu ficha.</p>
+<p class="seguir"><button class="boton" type="button" id="descargar">Descargar mi ficha</button></p><p id="mensaje" role="status"></p>
+<p class="orden comprueba">Crea una carpeta nueva con este nombre: <b>Mi skill</b>. Pasa la ficha a esa carpeta.</p></li>
+</ol>
+<p class="orden fin">Primero decides cómo es el trabajo. Después lo encargas.</p>
+<p><a href="../../index.html">Volver a la página del curso</a></p>
+</main><script src="../tus-usos/fichas.js"></script><script src="ruta.js"></script></body></html>
