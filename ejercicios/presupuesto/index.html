@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>El presupuesto de la Caja</title><meta name="description" content="Ejercicio del taller Trabajar con agentes de IA"><link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../curso.css"><link rel="stylesheet" href="../siete-pasos/pasos.css">
+<style>.encargo{white-space:pre-line;font-weight:500;line-height:1.45}.copiar{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:1rem;font-size:1.2rem}.copiar .boton{border:0;font-family:inherit;font-size:1.2rem;cursor:pointer}.cuenta{width:min(100%,38rem)}.cuenta li{gap:1rem}.cuenta span{text-align:right}.tabla{overflow-x:auto;margin-top:1rem}table{border-collapse:collapse;width:100%;background:var(--papel);border-radius:.6rem;font-size:1.15rem;font-variant-numeric:tabular-nums}th,td{padding:.7rem .9rem;text-align:right;border-bottom:1px solid var(--linea)}th:first-child,td:first-child{text-align:left}tr:last-child>*{border-bottom:0;font-weight:700}@media(max-width:36rem){table{font-size:1rem}th,td{padding:.6rem .4rem}}</style></head>
+<body><main class="ancho">
+<header><h1>El presupuesto de la Caja</h1><p class="orden">Vas a pedir un análisis del presupuesto de la Caja de Seguro Social. El agente prepara un Excel con una tabla, un gráfico y tres conclusiones.</p></header>
+<section class="antes"><h2>Antes de empezar</h2><p class="orden">Usa el proyecto <b>Presupuesto</b> del ejercicio anterior y abre una conversación nueva.</p><p class="orden">¿No tienes la carpeta? <a href="../calcular/index.html">Descárgala aquí</a>.</p></section>
+<ol class="pasos">
+<li id="paso-1"><h2><span class="num">1</span> Los grupos</h2><p class="orden">Cada partida de la hoja pertenece a un grupo. Hay cuatro.</p>
+<ul class="cuenta"><li><b>Personal</b><span>Sueldos y cuotas</span></li><li><b>Servicios</b><span>Luz, alquileres, servicios médicos</span></li><li><b>Materiales y medicinas</b><span>Medicinas, material médico, comida</span></li><li><b>Pensiones y otras ayudas</b><span>Pensiones, subsidios, becas</span></li></ul></li>
+<li id="paso-2"><h2><span class="num">2</span> El encargo</h2><p class="orden">Lee el encargo. Cópialo, pégalo en la conversación y envíalo.</p>
+<p class="pregunta encargo" id="encargo">Analiza la hoja presupuesto_caja_abril_2026. Crea un Excel nuevo, con el nombre analisis_presupuesto, y guárdalo en esta carpeta.
+
+El Excel tiene que incluir:
+1. Una hoja con los datos.
+2. Una tabla con los cuatro grupos y el total: presupuesto, comprometido, pagado, porcentaje comprometido y porcentaje pagado. Calcula los porcentajes sobre el presupuesto. Usa fórmulas de Excel, para que yo pueda ver cada cálculo.
+3. Un gráfico de barras que compare el porcentaje comprometido y el porcentaje pagado de cada grupo.
+4. Tres conclusiones. Cada una con su cifra. Di solo lo que muestran los datos, sin explicar las causas.
+
+Escribe las cifras como en Panamá: coma para los miles y punto para los decimales.
+
+Haz una versión sencilla. Cuando tenga las cuatro partes, guarda el Excel y termina. No lo abras: lo abro yo.</p>
+<p class="copiar"><button class="boton" type="button" id="copiar">Copiar el encargo</button> <span id="copiado" role="status"></span></p>
+<p class="orden comprueba">Mientras trabaja, lee los pasos que va dando.</p></li>
+<li id="paso-3"><h2><span class="num">3</span> La tabla</h2><p class="orden">Abre el Excel <b>analisis_presupuesto</b>. Compara la tabla con esta.</p>
+<div class="tabla"><table><thead><tr><th scope="col">Grupo</th><th scope="col">Comprometido</th><th scope="col">Pagado</th></tr></thead><tbody><tr><td>Personal</td><td>31.4 %</td><td>31.4 %</td></tr><tr><td>Servicios</td><td>44.0 %</td><td>14.2 %</td></tr><tr><td>Materiales y medicinas</td><td>55.1 %</td><td>4.2 %</td></tr><tr><td>Pensiones y otras ayudas</td><td>33.8 %</td><td>33.7 %</td></tr><tr><td>Total</td><td>36.5 %</td><td>28.3 %</td></tr></tbody></table></div>
+<p class="orden comprueba">Los datos llegan hasta abril. Ha pasado un tercio del año: el 33.3 %.</p></li>
+<li id="paso-4"><h2><span class="num">4</span> La fórmula</h2><p class="orden">Haz clic en un porcentaje de la tabla de tu Excel. Arriba aparece la fórmula.</p>
+<p class="orden comprueba">Elige dos porcentajes de dinero comprometido y calcúlalos con la calculadora: divide el dinero comprometido entre el presupuesto y multiplica por 100.</p></li>
+<li id="paso-5"><h2><span class="num">5</span> Las medicinas</h2><p class="orden">Escribe esta pregunta y envíala.</p><p class="pregunta">En la partida «Productos medicinales y farmacéuticos», ¿qué porcentaje del presupuesto está comprometido y qué porcentaje está pagado?</p>
+<ul class="cuenta"><li><b>Comprometido</b><span>72.3 %</span></li><li><b>Pagado</b><span>2.3 %</span></li></ul>
+<p class="orden comprueba">Ahora escribe esta otra pregunta y envíala.</p><p class="pregunta">¿La hoja explica por qué hay tanta diferencia?</p>
+<p class="orden comprueba">La respuesta es no. La hoja muestra la diferencia, pero no la causa. Comenta con el grupo dónde buscarías la explicación.</p></li>
+</ol>
+<p class="orden fin">Cada cifra tiene su cálculo. La causa hay que buscarla en otra fuente.</p><p><a href="../../index.html">Volver a la página del curso</a></p>
+</main>
+<script>
+document.getElementById("copiar").addEventListener("click", async () => {
+  const e = document.getElementById("encargo"), s = document.getElementById("copiado");
+  try { await navigator.clipboard.writeText(e.textContent); s.textContent = "Copiado"; }
+  catch { getSelection().selectAllChildren(e); s.textContent = "El texto está seleccionado. Cópialo con el teclado."; }
+});
+</script></body></html>

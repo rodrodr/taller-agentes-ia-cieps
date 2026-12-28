@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>El agente calcula</title><meta name="description" content="Ejercicio del taller Trabajar con agentes de IA"><link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../curso.css"><link rel="stylesheet" href="../siete-pasos/pasos.css">
+<style>.encargo{white-space:pre-line;font-weight:500;line-height:1.45}.copiar{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:1rem;font-size:1.2rem}.copiar .boton{border:0;font-family:inherit;font-size:1.2rem;cursor:pointer}.cuenta{width:min(100%,38rem)}.cuenta li{gap:1rem}.cuenta span{text-align:right}.tabla{overflow-x:auto;margin-top:1rem}table{border-collapse:collapse;width:100%;background:var(--papel);border-radius:.6rem;font-size:1.15rem;font-variant-numeric:tabular-nums}th,td{padding:.7rem .9rem;text-align:right;border-bottom:1px solid var(--linea)}th:first-child,td:first-child{text-align:left}tr:last-child>*{border-bottom:0;font-weight:700}@media(max-width:36rem){table{font-size:1rem}th,td{padding:.6rem .4rem}}</style></head>
+<body><main class="ancho">
+<header><h1>El agente calcula</h1><p class="orden">Vas a hacer tres preguntas a una hoja de datos. El agente calcula las respuestas y te enseña la operación.</p></header>
+<section class="antes"><h2>Antes de empezar</h2><p class="orden">Descarga la carpeta Presupuesto. Contiene el presupuesto de funcionamiento de la Caja de Seguro Social, con datos hasta abril de 2026.</p><a class="boton" href="../../materiales/Presupuesto.zip" download>Descargar Presupuesto.zip</a><p><b>En Windows:</b> haz clic derecho en el archivo y elige «Extraer todo». <b>En Mac:</b> haz doble clic en el archivo.</p></section>
+<ol class="pasos">
+<li id="paso-1"><h2><span class="num">1</span> La hoja</h2><p class="orden">Abre la carpeta <b>Presupuesto</b> y abre la hoja <b>presupuesto_caja_abril_2026</b>. Mira estas tres columnas.</p>
+<ul class="cuenta"><li><b>Presupuesto</b><span>El dinero previsto para todo el año</span></li><li><b>Comprometido</b><span>El dinero ya reservado para un gasto</span></li><li><b>Pagado</b><span>El dinero ya entregado</span></li></ul>
+<p class="orden comprueba">Las cantidades están en balboas. Cierra la hoja.</p></li>
+<li id="paso-2"><h2><span class="num">2</span> El proyecto</h2><p class="orden">Crea un proyecto con la carpeta <b>Presupuesto</b> y abre una conversación nueva.</p><p><a href="../crear-proyecto/index.html">Ver cómo se crea un proyecto</a></p></li>
+<li id="paso-3"><h2><span class="num">3</span> Las tres preguntas</h2><p class="orden">Copia el encargo, pégalo en la conversación y envíalo.</p>
+<p class="pregunta encargo" id="encargo">Responde a tres preguntas con la hoja presupuesto_caja_abril_2026. Enséñame la operación de cada respuesta.
+
+1. ¿Cuánto suma el presupuesto de funcionamiento?
+2. ¿Qué porcentaje del presupuesto está comprometido?
+3. ¿Qué partida tiene más dinero comprometido?
+
+Escribe las cifras como en Panamá: coma para los miles y punto para los decimales.</p>
+<p class="copiar"><button class="boton" type="button" id="copiar">Copiar el encargo</button> <span id="copiado" role="status"></span></p>
+<p class="orden comprueba">Comprueba las respuestas.</p>
+<ul class="cuenta"><li><b>Presupuesto</b><span>5,429 millones</span></li><li><b>Comprometido</b><span>36.5 %</span></li><li><b>Partida</b><span>Pensión de vejez, 866.6 millones</span></li></ul></li>
+<li id="paso-4"><h2><span class="num">4</span> La comprobación</h2><p class="orden">Ahora calculas tú. Abre la hoja en Excel y haz clic en la letra <b>D</b>, encima de «Presupuesto». Se selecciona toda la columna.</p>
+<p class="orden comprueba">Mira la suma en la parte de abajo de la ventana. Tiene que ser 5,429,000,000.</p></li>
+</ol>
+<p class="orden fin">El agente calcula y te enseña la operación. Tú compruebas el resultado.</p><p><a href="../../index.html">Volver a la página del curso</a></p>
+</main>
+<script>
+document.getElementById("copiar").addEventListener("click", async () => {
+  const e = document.getElementById("encargo"), s = document.getElementById("copiado");
+  try { await navigator.clipboard.writeText(e.textContent); s.textContent = "Copiado"; }
+  catch { getSelection().selectAllChildren(e); s.textContent = "El texto está seleccionado. Cópialo con el teclado."; }
+});
+</script></body></html>
