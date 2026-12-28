@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Antes del curso</title><meta name="description" content="Cómo preparar la computadora para el taller Trabajar con agentes de IA"><link rel="icon" href="data:,">
+<link rel="stylesheet" href="curso.css"><link rel="stylesheet" href="ejercicios/siete-pasos/pasos.css">
+<style>[hidden]{display:none!important}.elige{gap:1.2rem}.elige fieldset{margin:0;padding:0;border:0;min-width:0}.elige legend{padding:0 0 .5rem;font-size:1.25rem;font-weight:600}.ops{display:flex;flex-wrap:wrap;gap:.6rem}
+.opcion{display:flex;align-items:center;gap:.6rem;min-width:8.5rem;padding:.7rem 1.1rem;border:2px solid var(--linea);border-radius:.6rem;font-size:1.25rem;cursor:pointer}.opcion:has(:checked){border-color:var(--agente);background:var(--agente-f);color:var(--agente);font-weight:600}.opcion:has(:focus-visible){outline:3px solid var(--marca);outline-offset:3px}.opcion input{width:1.2rem;height:1.2rem;margin:0;accent-color:var(--agente)}
+.pasos{counter-reset:p}.pasos>li{counter-increment:p}.num::before{content:counter(p)}.pasos>li p+p,.pasos div p,.pasos p+div,.pasos div+p,.pasos div+div,.pasos ol+div{margin-top:.8rem}.pasos div p:first-child{margin-top:0}.bajada{padding-block:.4rem}.bajada .boton{display:inline-block}
+.mini{display:grid;gap:.4rem;margin:.9rem 0 0;padding-left:1.4rem;font-size:1.25rem}.copiar{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center;font-size:1.2rem;font-weight:600}.copiar button{border:0;font:inherit;font-weight:600;cursor:pointer}div.pregunta{overflow-wrap:anywhere;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:1.05rem}
+.aviso p+p{margin-top:.3rem}</style></head>
+<body><main class="ancho">
+<header><h1>Antes del curso</h1><p class="orden">Prepara tu computadora antes del lunes 25 de enero. Tardarás unos 30 minutos.</p></header>
+<section class="antes elige"><h2>Tu computadora</h2>
+<fieldset><legend>¿Qué programa vas a usar? Elige el que te indicó la organización.</legend><div class="ops"><label class="opcion"><input type="radio" name="programa" value="claude"> Claude</label><label class="opcion"><input type="radio" name="programa" value="opencode"> OpenCode</label></div></fieldset>
+<fieldset><legend>¿Qué computadora tienes?</legend><div class="ops"><label class="opcion"><input type="radio" name="sistema" value="windows"> Windows</label><label class="opcion"><input type="radio" name="sistema" value="mac"> Mac</label></div></fieldset></section>
+<p class="orden comprueba" id="elige">Elige las dos respuestas para ver tus pasos.</p>
+<div id="todo">
+<p class="aviso"><b>¿Tu computadora no te deja instalar un programa?</b> Para y avisa a la organización del curso.</p>
+<ol class="pasos">
+<li><h2><span class="num"></span> El programa</h2><div data-para="claude"><p class="orden">Descarga Claude, ábrelo e inicia sesión con la cuenta que te indicó la organización.</p><p class="bajada"><a class="boton" href="https://claude.com/download" target="_blank" rel="noopener">Descargar Claude</a></p><p>La cuenta necesita un plan de pago. Con el plan gratuito, Claude no puede trabajar con carpetas.</p></div><div data-para="opencode"><p class="orden">Descarga OpenCode, instálalo y ábrelo. Elige la versión para tu computadora.</p><p class="bajada"><a class="boton" href="https://opencode.ai/download" target="_blank" rel="noopener">Descargar OpenCode</a></p><div data-para="mac"><p>¿No sabes qué Mac tienes? Abre el menú Apple y haz clic en «Acerca de este Mac». Si dice «Chip», elige Apple Silicon. Si dice «Procesador», elige Intel.</p></div></div></li>
+<li><h2><span class="num"></span> Chrome, Word y Excel</h2><p class="orden">Abre los tres programas para comprobar que los tienes.</p><p>¿Te falta Chrome? <a href="https://www.google.com/chrome/" target="_blank" rel="noopener">Descárgalo aquí</a>. Si te falta Word o Excel, avisa a la organización del curso.</p></li>
+<li data-para="opencode"><h2><span class="num"></span> Node.js</h2><div data-para="opencode"><p class="orden">OpenCode lo necesita para usar el navegador. Abre la página y haz clic en el botón del instalador.</p><p class="bajada"><a class="boton" href="https://nodejs.org/es/download" target="_blank" rel="noopener">Descargar Node.js</a></p><div data-para="windows"><p>El botón dice <b>Windows Installer (.msi)</b>. Abre el archivo y acepta las opciones que propone.</p></div><div data-para="mac"><p>El botón dice <b>macOS Installer (.pkg)</b>. Abre el archivo y acepta las opciones que propone.</p></div></div></li>
+<li data-para="opencode"><h2><span class="num"></span> uv</h2><div data-para="opencode"><p class="orden">OpenCode lo necesita para consultar los debates de la Asamblea. Se instala con una orden.</p><div data-para="windows"><ol class="mini"><li>Abre el menú Inicio, escribe <b>PowerShell</b> y ábrelo.</li><li>Copia esta orden, pégala en la ventana y pulsa Intro.</li></ol><div class="pregunta" id="uv-win">powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"</div><p class="copiar"><button class="boton" type="button" data-copia="uv-win">Copiar la orden</button> <span role="status"></span></p></div><div data-para="mac"><ol class="mini"><li>Pulsa Cmd y la barra espaciadora, escribe <b>Terminal</b> y ábrelo.</li><li>Copia esta orden, pégala en la ventana y pulsa Intro.</li></ol><div class="pregunta" id="uv-mac">curl -LsSf https://astral.sh/uv/install.sh | sh</div><p class="copiar"><button class="boton" type="button" data-copia="uv-mac">Copiar la orden</button> <span role="status"></span></p></div><p class="orden">Cuando termine, cierra la ventana. Cierra también OpenCode y ábrelo otra vez.</p><p>La orden es la de la <a href="https://docs.astral.sh/uv/getting-started/installation/" target="_blank" rel="noopener">página oficial de uv</a>.</p></div></li>
+<li><h2><span class="num"></span> La carpeta ParlaIbero</h2><p class="orden">Descárgala y guárdala en tus documentos. Ocupa 135 MB.</p><p class="bajada"><a class="boton" href="https://github.com/rodrodr/taller-agentes-ia-cieps/releases/latest/download/ParlaIbero.zip">Descargar ParlaIbero.zip</a></p><div data-para="windows"><p>Haz clic derecho en el archivo y elige «Extraer todo».</p></div><div data-para="mac"><p>Haz doble clic en el archivo.</p></div></li>
+<li><h2><span class="num"></span> La prueba</h2><p class="orden">Descarga la carpeta <b>Curso</b>, extráela y ábrela en tu programa.</p><p class="bajada"><a class="boton" href="materiales/Curso.zip" download>Descargar Curso.zip</a></p><p><a href="ejercicios/siete-pasos/index.html#paso-1">Ver dónde se abre la carpeta</a></p><p class="orden">Escribe esta pregunta y envíala.</p><p class="pregunta">¿Qué archivos hay en esta carpeta?</p><p class="orden">Si la respuesta nombra seis archivos, tu programa funciona.</p><div data-para="opencode"><p class="orden">Ahora abre la carpeta <b>ParlaIbero</b> y una conversación nueva. Escribe esta pregunta y envíala.</p><p class="pregunta">¿Está ParlaIbero conectado?</p><p class="orden">La respuesta tiene que ser sí. La primera vez puede tardar unos minutos.</p></div></li>
+<li><h2><span class="num"></span> Tus tareas</h2><p class="orden">Escribe cinco tareas que repites en tu trabajo. Tráelas el jueves 28 de enero.</p><p>Por ejemplo: preparar el informe mensual, responder solicitudes o hacer actas.</p></li>
+</ol>
+<p class="orden fin">Todo está listo. Nos vemos el lunes.</p>
+</div>
+<p><a href="index.html">Volver a la página del curso</a></p>
+</main><script>
+(function () {
+  const $ = i => document.getElementById(i), r = [...document.querySelectorAll('.elige input')];
+  const valor = n => (r.find(x => x.name === n && x.checked) || {}).value;
+  /* La dirección puede llevar la elección: antes-del-curso.html#claude-windows */
+  const h = location.hash.slice(1).split('-'); r.forEach(x => { if (h.includes(x.value)) x.checked = true; });
+  function pinta() {
+    const p = valor('programa'), s = valor('sistema'), listo = !!(p && s);
+    $('todo').hidden = !listo; $('elige').hidden = listo;
+    document.querySelectorAll('[data-para]').forEach(e => e.hidden = ![p, s].includes(e.dataset.para));
+    if (listo) history.replaceState(null, '', '#' + p + '-' + s);
+  }
+  r.forEach(x => x.addEventListener('change', pinta)); pinta();
+  document.querySelectorAll('[data-copia]').forEach(b => b.addEventListener('click', async () => {
+    const e = $(b.dataset.copia), d = b.parentElement.querySelector('[role=status]');
+    try { await navigator.clipboard.writeText(e.textContent); d.textContent = 'Copiada'; }
+    catch { getSelection().selectAllChildren(e); d.textContent = 'Está seleccionada. Cópiala con Ctrl+C o Cmd+C.'; }
+  }));
+})();
+</script></body></html>
