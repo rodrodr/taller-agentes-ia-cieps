@@ -9,6 +9,7 @@ body{margin:0;background:var(--fondo);color:var(--tinta);font:1.125rem/1.5 "Aven
 h1,h2,h3,p,ol{margin:0}h1,h2,h3{line-height:1.1;letter-spacing:-.015em;text-wrap:balance}
 .ancho{width:min(100% - 2.5rem,58rem);margin-inline:auto}
 :focus-visible{outline:3px solid var(--marca);outline-offset:3px}
+.salto{position:absolute;z-index:9;left:1rem;top:-5rem;padding:.6rem 1.1rem;border-radius:0 0 .6rem .6rem;background:var(--papel);color:var(--marca);font-weight:600}.salto:focus{top:0}
 .portada{background:var(--banda);color:#fff;padding-block:clamp(2.5rem,8vh,4.5rem)}
 .portada h1{font-size:clamp(2.4rem,9vw,4.5rem);max-width:13ch}
 .lema{margin-top:1rem;font-size:clamp(1.2rem,4vw,1.5rem);line-height:1.35;max-width:32ch}
@@ -18,7 +19,7 @@ h1,h2,h3,p,ol{margin:0}h1,h2,h3{line-height:1.1;letter-spacing:-.015em;text-wrap
 .dias{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(1rem,3vh,1.75rem);border-bottom:2px solid var(--linea)}
 .dias a{padding:.6rem .25rem .7rem;margin-bottom:-2px;border-bottom:5px solid transparent;color:var(--suave);text-align:center;text-decoration:none;line-height:1.2}
 .dias b{display:block;font-size:2rem;line-height:1.1;font-variant-numeric:tabular-nums}
-.dias a:hover{color:var(--marca)}
+.dias a:not([aria-selected=true]):hover{color:var(--marca);border-color:var(--suave)}
 .dias [aria-selected=true]{color:var(--marca);border-color:var(--agente);font-weight:600}
 .panel{padding-block:1.75rem 3rem}.panel[hidden]{display:none}
 .cuerpo{display:grid;gap:.4rem;justify-items:start}
@@ -33,7 +34,7 @@ summary::after{content:"";flex:none;width:.6rem;height:.6rem;margin:-.3rem .3rem
 [open]>summary::after{margin-top:.3rem;transform:rotate(-135deg)}
 .dentro{display:grid;gap:.35rem;justify-items:start;padding-bottom:1.6rem}
 summary span,.pausa span{flex:none;font-size:1.05rem;color:var(--suave);font-variant-numeric:tabular-nums}
-.pausa{justify-content:space-between}.pausa span{margin-right:2.2rem}
+.pausa{justify-content:space-between}.pausa span{margin-right:1.9rem}
 .pausa{padding-block:.7rem;border-top:1px solid var(--linea);color:var(--suave)}
 .ejercicio{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;width:min(100%,26rem);margin-top:.85rem;padding:.9rem 1.2rem;border:2px solid;border-radius:.8rem;background:var(--agente-f);color:var(--agente);text-decoration:none}
 .ejercicio small{display:block;font-size:1rem}.ejercicio b{font-size:1.35rem;line-height:1.2}
@@ -41,5 +42,5 @@ summary span,.pausa span{flex:none;font-size:1.05rem;color:var(--suave);font-var
 .ejercicio:hover svg{transform:translateX(4px)}
 .video{width:100%;margin:.85rem 0 0}.video video{display:block;width:100%;height:auto;border-radius:.8rem;border:1px solid var(--linea);background:#f1f5f7}
 .video figcaption{margin-top:.6rem;line-height:1.3}.video small{display:block;font-size:1rem;color:var(--suave)}.video b{font-size:1.25rem}
-@media(max-width:36rem){.dias a{font-size:1rem}.dias b{font-size:1.6rem}summary{gap:.75rem}summary h3{font-size:1.25rem}}
+@media(max-width:36rem){.dias a{font-size:1rem}.dias b{font-size:1.6rem}summary{gap:.75rem}.pausa span{margin-right:1.65rem}summary h3{font-size:1.25rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}

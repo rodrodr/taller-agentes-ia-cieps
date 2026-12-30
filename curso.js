@@ -10,6 +10,11 @@
   const guardar = () => { try { sessionStorage.setItem(clave, JSON.stringify(visto)); } catch (e) {} };
   const parar = (caja) => caja.querySelectorAll("video").forEach((v) => v.pause());
 
+  // Se vuelve al bloque del ejercicio del que se viene, también si se llegó a él con «Siguiente».
+  const entrada = performance.getEntriesByType("navigation")[0], viene = document.referrer.split(/[?#]/)[0].replace(/\/$/, "/index.html");
+  const origen = entrada && entrada.type === "navigate" && [...document.querySelectorAll(".ejercicio")].find((a) => a.href === viene);
+  if (origen) { visto.dia = origen.closest(".panel").id; visto.bloque = bloques.indexOf(origen.closest("details")); }
+
   function abrir(id) {
     pestañas.forEach((p, i) => {
       const activa = paneles[i].id === id;

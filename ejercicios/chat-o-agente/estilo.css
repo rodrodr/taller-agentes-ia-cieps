@@ -9,17 +9,18 @@
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 body{margin:0;min-height:100dvh;background:var(--fondo);color:var(--tinta);font:1.0625rem/1.5 "Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif}
-main{width:min(100% - 2.5rem,44rem);margin-inline:auto;padding-block:clamp(1.5rem,6vh,4rem)}
+main{width:min(100% - 2.5rem,58rem);margin-inline:auto;padding-block:clamp(1.5rem,6vh,4rem)}
 h1,h2,p,ol,ul{margin:0}h1,h2{line-height:1.15;text-wrap:balance;letter-spacing:-.015em}
 h1{font-size:clamp(2.1rem,8vw,3.4rem);color:var(--marca)}
+.salto{position:absolute;z-index:9;left:1rem;top:-5rem;padding:.6rem 1.1rem;border-radius:0 0 .6rem .6rem;background:var(--papel);color:var(--marca);font-weight:600}.salto:focus{top:0}
 :focus-visible{outline:3px solid var(--marca);outline-offset:3px}
 [tabindex="-1"]:focus{outline:none}
 button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
 .icono{display:inline-grid;flex:none}.icono svg{width:1.5em;height:1.5em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
 .principal{min-height:3.25rem;padding:.75rem 1.6rem;border:0;border-radius:.6rem;background:var(--marca);color:var(--papel);font-weight:600}
 .secundario{min-height:2.75rem;padding:.5rem 1rem;border:1px solid var(--linea);border-radius:.6rem;background:none}
-.principal:hover{filter:brightness(1.12)}.secundario:hover{background:var(--papel)}
-.pila{display:grid;gap:1.75rem;justify-items:start}.pila>ol,.pila>.opciones,.pila>.avance{width:100%}
+@media(hover:hover){.principal:hover{background:var(--papel);color:var(--marca);box-shadow:inset 0 0 0 2px var(--marca)}.secundario:hover{background:var(--papel);border-color:var(--marca)}.opciones button:hover{box-shadow:inset 0 0 0 3px}}
+.pila{max-width:44rem;display:grid;gap:1.75rem;justify-items:start}.pila>ol,.pila>.opciones,.pila>.avance{width:100%}
 .suave{color:var(--suave)}
 .avance{display:flex;gap:1rem;align-items:center;color:var(--suave)}
 .avance progress{appearance:none;flex:1;height:.5rem;border:0;border-radius:1rem;overflow:hidden;background:var(--linea)}

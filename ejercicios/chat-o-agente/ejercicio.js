@@ -15,7 +15,9 @@
     const d = T.nodo("div", "pila"); d.append(...hijos); app.replaceChildren(d);
     if (enfocar) { enfocar.tabIndex = -1; enfocar.focus({ preventScroll: true }); scrollTo(0, 0); }
   }
+  const sigue = document.querySelector(".sigue");   // se esconde mientras se responde
   function inicio(foco) {
+    sigue.hidden = false;
     const h = T.nodo("h1", "", E.titulo);
     pintar(foco && h, h, T.nodo("p", "instruccion", E.instruccion),
       ...(E.consejo ? [T.nodo("p", "consejo", E.consejo)] : []),
@@ -23,6 +25,7 @@
       T.nodo("p", "suave", `${total} encargos. Respuestas anónimas.`));
   }
   function pregunta(i) {
+    sigue.hidden = true;
     const p = E.preguntas[i];
     const avance = T.nodo("div", "avance"), barra = T.nodo("progress");
     barra.max = total; barra.value = i + 1; barra.setAttribute("aria-label", "Avance");
@@ -51,6 +54,7 @@
     }
   }
   function terminar(foco = true) {
+    sigue.hidden = false;
     const aciertos = E.preguntas.filter(p => s.respuestas[p.id] === p.correcta).length;
     const h = T.nodo("h1", "", `${aciertos} de ${total} aciertos`);
     const lista = T.nodo("ol", "revision");
