@@ -16,6 +16,16 @@ h1,h2,h3,p,ol{margin:0}h1,h2,h3{line-height:1.1;letter-spacing:-.015em;text-wrap
 .lugar{margin-top:1.25rem;color:#c9dfec}
 .profesor{margin-top:.8rem;line-height:1.45}
 .bajar{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}.bajar a{display:inline-block;padding:.7rem 1.3rem;border:2px solid #fff;border-radius:.6rem;color:#fff;font-weight:600;text-decoration:none}.bajar a:hover{background:#fff;color:var(--banda)}.portada :focus-visible{outline-color:#fff}
+.muestra{display:none}
+@media(min-width:60rem){.portada .ancho{display:grid;grid-template-columns:minmax(0,1fr) 25rem;gap:2.5rem;align-items:center}.portada h1{font-size:4.2rem}.profesor{font-size:1.05rem}.muestra{display:block;width:100%;height:auto;overflow:visible;font-family:inherit}}
+/* La primera vez, los archivos empiezan sueltos y el agente los ordena. */
+@media(prefers-reduced-motion:no-preference){
+  .estrena .carpeta{animation:aparece .45s .9s backwards ease-out}
+  .estrena .hoja{transform-box:fill-box;transform-origin:center;animation:guarda .65s calc(1.45s + var(--n)*.16s) backwards cubic-bezier(.3,0,.15,1)}
+  .estrena .hecho{animation:aparece .45s 3.1s backwards ease-out}
+}
+@keyframes aparece{from{opacity:0;transform:translateY(10px)}}
+@keyframes guarda{from{transform:translate(var(--x),var(--y)) rotate(var(--r))}}
 .dias{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(1rem,3vh,1.75rem);border-bottom:2px solid var(--linea)}
 .dias a{padding:.6rem .25rem .7rem;margin-bottom:-2px;border-bottom:5px solid transparent;color:var(--suave);text-align:center;text-decoration:none;line-height:1.2}
 .dias b{display:block;font-size:2rem;line-height:1.1;font-variant-numeric:tabular-nums}

@@ -7,6 +7,8 @@
   let visto = {};
   try { visto = JSON.parse(sessionStorage.getItem(clave)) || {}; } catch (e) {}
   if (visto.hoy !== hoy) visto = { hoy };
+  // El dibujo de la portada se mueve una vez al día; al volver de un ejercicio, ya está ordenado.
+  if (!visto.muestra) { visto.muestra = true; document.querySelector(".muestra").classList.add("estrena"); }
   const guardar = () => { try { sessionStorage.setItem(clave, JSON.stringify(visto)); } catch (e) {} };
   const parar = (caja) => caja.querySelectorAll("video").forEach((v) => v.pause());
 
